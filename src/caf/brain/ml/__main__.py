@@ -1,7 +1,4 @@
-"""
-Created on: 15/1/2025
-Original author: Adil Zaheer
-"""
+"""Main entry point to caf.brAIn machine learning pipline."""
 
 # Built-Ins
 import argparse
@@ -57,7 +54,7 @@ def model_setup():
         type=Path,
         default=Path("brain.yml"),
         help=(
-            "Path to YAML config file. You should use docs/usage/config.rst \n"
+            "Path to YAML config file. You should use docs/usage/brain.rst \n"
             "as guidance and examples/brain.yml as a template.\n"
         ),
     )

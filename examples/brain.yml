@@ -5,7 +5,7 @@
 #they apply to your data (e.g. categorical_features is required if you have
 #categorical features).
 #
-#It is advised to refer to docs/config.rst for full guidance and explanation on
+#It is advised to refer to docs/brain.rst for full guidance and explanation on
 #how to run the model.
 
 
@@ -32,6 +32,7 @@ transforming_inputs:
     sample_size_encode: False
     select_encode_values: False
     encode_values_to_drop: null
+    skip_encoding_and_scaling: False
 
 modelling:
     model_choice: null # (required)
